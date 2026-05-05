@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Aggregator</title>
+  <link rel="stylesheet" href="styleeeee.css">
+</head>
+<body>
+  <header>
+    <h1>📰 HEADLINERS</h1>
+    <input type="text" id="searchInput" placeholder="Search news.....">
+    <button onclick="searchNews()">Search</button>
+    <button id="voiceBtn">🎤</button>
+    
+  </header>
+
+  <nav>
+    <button onclick="fetchNews('technology')">Technology</button>
+    <button onclick="fetchNews('sports')">Sports</button>
+    <button onclick="fetchNews('health')">Health</button>
+    <button onclick="fetchNews('business')">Business</button>
+    <button onclick="fetchNews('entertainment')">Entertainment</button>
+  </nav>
+  <div id="main-content">
+  <h1>Welcome to Your News App</h1>
+
+  <p>Stay updated with the latest news from around the world. Use the search bar above to find specific topics or browse through different categories using the buttons provided.</p>
+</div>
+
+
+  <div class="main-layout">
+    <!-- Left: News + Videos -->
+    <div class="content-section">
+      <h2 style="text-align:center; margin-top:20px;">🎥 Video News</h2>
+      <div id="videoNewsContainer" class="video-grid"></div>
+      <main id="newsContainer"></main>
+    </div>
+
+
+    <!-- Toggle Button (always visible) -->
+<button id="toggleSidebar">⮜</button>
+
+<!-- Right: Cricket Scores Sidebar -->
+<aside class="sidebar" id="cricketSidebar">
+  <div class="sidebar-header">
+    <h2>🏏 Live Cricket Scores</h2>
+  </div>
+  <div id="cricketScores" class="score-container"></div>
+</aside>
+
+
+  <script src="scripthead.js"></script>
+</body>
+</html>
